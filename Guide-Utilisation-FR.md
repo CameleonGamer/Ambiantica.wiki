@@ -27,6 +27,10 @@ En partie (solo ou multijoueur) :
 - Appuyez sur **`Échap`** ou **`O`** pour refermer le studio tout en gardant votre shader actif dans Minecraft.
 
 ### Organisation de l'écran
+
+![Aperçu complet d'Ambiantica Studio](images/studio-overview.png)
+*Ambiantica Studio ouvert en jeu avec fond transparent `Glass (25%)`, rendu monde Iris en direct, inspecteur de nœud et minimap.*
+
 1. **Barre supérieure** :
    - **`[T]` / `[N]`** : replier/déplier la **Bibliothèque de nœuds** (gauche) et l'**Inspecteur de propriétés** (droite).
    - **`Projets`** : sauvegarder/charger des projets `.ambiantica`, sauvegarder vos préréglages personnels ou créer un projet vide.
@@ -51,6 +55,9 @@ En partie (solo ou multijoueur) :
 5. Reliez le nœud dans la chaîne :
    - Faites **`Ctrl + Clic Gauche + Glisser`** sur le câble qui entre dans **`Master Output → Screen Color`** pour le couper au couteau (ou rebranchez la sortie précédente dans l'entrée `Color` de votre nouveau nœud, puis reliez sa sortie `Out` vers `Master Output → Screen Color`).
 6. Ajustez les curseurs directement sur la carte (ou cliquez sur un chiffre pour saisir une valeur précise au clavier) : le rendu Minecraft se met à jour en direct !
+
+![Ajout rapide de nœud et graphe Cyberpunk](images/quickadd-cyberpunk.png)
+*Menu d'ajout rapide (`Shift + A` ou Clic Droit court) directement sur un graphe.*
 
 ---
 
@@ -87,6 +94,10 @@ Pour que les joueurs qui téléchargent votre `.zip` puissent régler des param�
 ## 6. Projets, Préréglages & Export `.zip`
 
 - **10 Préréglages intégrés** : *Realistic Cinematic ACES*, *Anime / Toon Shading*, *Manga / Comic Blocks*, *Dreamy Fantasy Atmosphere*, *Cyberpunk Neon & Bloom*, *Retro Arcade & PS1*, *Tropical Ocean & Caustics*, *Vibrant 3D Shadows & Water*, *Glowing Ores & Torchlight*, *Adaptive Night, Biome & Water*.
+
+| Vibrant 3D Shadows & Water (Jour) | Cyberpunk Neon & Bloom (Crépuscule) |
+|---|---|
+| ![Rendu Vibrant 3D Shadows en jeu](images/world-vibrant-shaders.png) | ![Rendu Cyberpunk Neon en jeu](images/world-cyberpunk-bloom.png) |
 - **Emplacements de sauvegarde** :
   - Graphe actif : `.minecraft/ambiantica/autosave.json`
   - Préférences studio : `.minecraft/ambiantica/studio-state.json`
@@ -103,6 +114,9 @@ Trois onglets dédiés dans **`Paramètres`** :
 - **Apparence** : langue (`Auto`, `Français`, `English`), **6 thèmes** (*Blender Dark*, *Obsidian Cyan*, *Nord Slate*, *Amber Graphite*, *Midnight Violet*, *Emerald Noir*), **8 accents de couleur**, **3 styles de coins**, opacité des panneaux et opacité du fond 3D.
 - **Éditeur & Anim.** : vitesse des animations (`Réactif`, `Fluide`, `Désactivées`), style & épaisseur des câbles + **Flux animé sur les câbles**, grille, aimant 10 px, minimap.
 - **Compil. & Touches** : rechargement auto Iris, descriptions au survol, guide inspecteur, et liste des raccourcis clavier.
+
+![Paramètres d'apparence et thèmes Ambiantica](images/settings-themes.png)
+*Onglet Apparence avec les 6 thèmes visuels, 8 couleurs d'accent, styles de coins et curseurs d'opacité.*
 
 ---
 
@@ -132,4 +146,7 @@ Trois onglets dédiés dans **`Paramètres`** :
 
 - **Le shader ne change pas à l'écran** : vérifiez que votre chaîne finit bien dans **`Master Output → Screen Color`**, que `ON` (Auto-Reload) est activé ou appuyez sur **`F5`**, et qu'Iris utilise bien les shaders dans les options vidéo.
 - **Bouton `! GLSL` rouge** : cliquez sur **`GLSL` → `Diagnostics`** pour afficher l'erreur OpenGL / Iris précise.
+
+![Inspecteur GLSL et Diagnostics Iris](images/glsl-diagnostics.png)
+*Onglet Diagnostics vérifiant la compilation et l'état du pipeline Iris en direct.*
 - **Signaler un bug** : appuyez sur **`F8`** (ou cliquez sur **`Bugs`**), décrivez le problème et exportez `.json` / `.txt` (dans `.minecraft/ambiantica/bug-reports/`) avant de l'envoyer sur [GitHub Issues](https://github.com/CameleonGamer/Ambiantica/issues).

@@ -52,6 +52,9 @@ Once inside a world:
 
 ### Workspace Layout
 
+![Ambiantica Studio Overview](images/studio-overview.png)
+*Ambiantica Studio open in-game with `Glass (25%)` see-through backdrop, live world shaders, node inspector, and minimap.*
+
 ```
 +-----------------------------------------------------------------------+
 | [T] Projects Presets Backdrop | - % + Fit Arrange || Bugs Export GLSL Settings ON/OFF LiveReload [N] |
@@ -94,6 +97,9 @@ Once inside a world:
    - Look at the wire entering **`Master Output → Screen Color`**.
    - Hold **`Ctrl + Left-Drag`** across that wire to cut it with the knife tool (or connect straight from the previous node's output into your new node's **`Color`** input, then wire your new node's **`Out`** into **`Master Output → Screen Color`**).
 6. Tweak the sliders directly on the node card (or click a slider's number to type an exact value!) or in the right Inspector. Within ~0.5 seconds, Iris reloads your live world preview!
+
+![Quick-Add Node Menu and Neon Shader Graph](images/quickadd-cyberpunk.png)
+*Opening Quick-Add (`Shift + A` / short right-click) directly over a wired shader graph.*
 
 ---
 
@@ -146,6 +152,10 @@ Use presets to learn node wiring patterns or jump-start your shader:
 8. **Vibrant 3D Shadows & Water** *(Realistic)* — Realtime shadow map, waving foliage, reflective 3D water, ACES + Bloom.
 9. **Glowing Ores & Torchlight** *(Fantasy)* — Material mask isolating emissive ores/lava/torches with soft bloom.
 10. **Adaptive Night, Biome & Water** *(Conditions)* — Switches shader look automatically based on time of day, biome, and swimming underwater.
+
+| Vibrant 3D Shadows & Water (Daytime) | Cyberpunk Neon & Bloom (Twilight) |
+|---|---|
+| ![Vibrant 3D Shadows & Water In-Game](images/world-vibrant-shaders.png) | ![Cyberpunk Neon & Bloom In-Game](images/world-cyberpunk-bloom.png) |
 
 ### Projects & Autosave Locations
 Ambiantica continuously auto-saves your work inside your `.minecraft` folder:
@@ -208,6 +218,9 @@ Open **`Settings`** from the top toolbar:
 - **Compiler & Keys tab**:
   - **Auto-Reload Iris on Edit**, **Hover Node Descriptions**, **Show Guide in Node Inspector**, plus an in-app Keyboard Shortcuts reference and **Reset Defaults**.
 
+![Studio Preferences and 6 UI Themes](images/settings-themes.png)
+*The Appearance settings tab showcasing the 6 studio themes, 8 accent overrides, corner styles, and opacity sliders.*
+
 ---
 
 ## 10. Debugging, GLSL Inspector & Bug Reporter (`F8`)
@@ -216,6 +229,9 @@ Open **`Settings`** from the top toolbar:
 If a node setup produces unexpected output or an OpenGL warning:
 - Click **`GLSL`** (turns red **`! GLSL`** if a compilation or Iris pipeline error occurs).
 - Inspect the generated shaders pass by pass (`final.fsh`, `composite*.fsh`, `gbuffers_*`, `shaders.properties`) and check the **`Diagnostics`** tab for Iris error logs.
+
+![Shader GLSL & Iris Diagnostics Modal](images/glsl-diagnostics.png)
+*Inspecting compiler status, generated shader files, and Iris OpenGL diagnostics.*
 
 ### Bug Reporter (`F8` or `Bugs` button)
 Found a bug in Ambiantica?
